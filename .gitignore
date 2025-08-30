@@ -1,0 +1,370 @@
+# Trader Behavior Insights - .gitignore
+
+# ===============================================
+# Python
+# ===============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# celery beat schedule file
+celerybeat-schedule
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+
+# ===============================================
+# Data Science Specific
+# ===============================================
+
+# Large datasets (keep smaller sample files)
+# Uncomment if you want to exclude large data files
+# *.csv
+# *.parquet
+# *.h5
+# *.hdf5
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Model files
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.h5
+
+# Training outputs
+logs/
+tensorboard_logs/
+wandb/
+mlruns/
+
+# Data directories (if using separate data folder)
+data/raw/
+data/processed/
+data/external/
+
+# Results and outputs
+results/
+outputs/
+artifacts/
+
+# ===============================================
+# IDE & Editor
+# ===============================================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ===============================================
+# OS Specific
+# ===============================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===============================================
+# Project Specific
+# ===============================================
+
+# Large merged dataset files (comment out if you want to track them)
+merged_trading_sentiment_data.csv
+
+# Temporary analysis files
+temp_*.csv
+temp_*.pkl
+*.tmp
+
+# Log files
+*.log
+analysis.log
+debug.log
+
+# Configuration files with sensitive data
+config.ini
+secrets.json
+api_keys.txt
+.env.local
+
+# Backup files
+*.bak
+*.backup
+*_backup.*
+backup_*
+
+# Output directories
+output/
+results/
+exports/
+
+# Cache directories
+.cache/
+cache/
+
+# ===============================================
+# Documentation
+# ===============================================
+
+# Compiled documentation
+docs/_build/
+docs/build/
+
+# Generated API docs
+api_docs/
+
+# ===============================================
+# Version Control
+# ===============================================
+
+# Git
+.git/
+.gitattributes
+
+# SVN
+.svn/
+
+# Mercurial
+.hg/
+.hgignore
+
+# ===============================================
+# Security & Sensitive Data
+# ===============================================
+
+# API keys and secrets
+*.key
+*.pem
+*.p12
+*.p8
+secrets/
+private/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials
+credentials.json
+token.json
+auth.json
+
+# ===============================================
+# Performance & Monitoring
+# ===============================================
+
+# Profiling output
+*.prof
+*.lprof
+*.memprof
+
+# Monitoring logs
+monitoring/
+metrics/
+
+# ===============================================
+# Miscellaneous
+# ===============================================
+
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Archive files
+archive/
+old/
+deprecated/
+
+# System files
+.DS_Store?
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# Lock files
+*.lock
+.lock
+
+# Node modules (if using any JS tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===============================================
+# Custom Excludes for This Project
+# ===============================================
+
+# Exclude very large processed files (optional)
+# processed_*.csv
+
+# Exclude personal notes
+notes.txt
+todo.txt
+scratch.*
+
+# Exclude experimental scripts
+experiment_*.py
+test_*.py
+prototype_*.py
