@@ -6,6 +6,11 @@ A comprehensive data science project analyzing the relationship between Bitcoin 
 
 This project explores **211,224 trades** across **32 unique accounts** from 2023-2025, correlated with **2,644 daily sentiment readings** to uncover hidden patterns and deliver actionable trading insights.
 
+<img width="1536" height="754" alt="Figure_1" src="https://github.com/user-attachments/assets/cbb27b1b-7e37-48ba-b95e-8db69790d173" />
+
+<img width="4470" height="2954" alt="FINAL_ANALYSIS_DASHBOARD" src="https://github.com/user-attachments/assets/10467f9a-0890-49f6-94f5-7d2ca5bed7ab" />
+
+
 ### 🔥 **Key Discovery**
 **Extreme Fear periods generate 4.7x higher daily profits ($52,794) compared to Greed periods ($11,302), despite having lower win rates!**
 
